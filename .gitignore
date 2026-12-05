@@ -2,6 +2,7 @@
 /out-tsc
 /dist
 /.build
+/toshare
 
 /node_modules
 npm-debug.log*
