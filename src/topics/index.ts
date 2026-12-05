@@ -8,6 +8,7 @@ import { healthTopic } from './health';
 import { timeTopic } from './time';
 import { cafeTopic } from './cafe';
 import { familyTopic } from './family';
+import { personTopic } from './person';
 import { travelTopic } from './travel';
 import { workTopic } from './work';
 import { weatherTopic } from './weather';
@@ -34,6 +35,7 @@ export const topics: Topic[] = [
   timeTopic,
   cafeTopic,
   familyTopic,
+  personTopic,
   travelTopic,
   workTopic,
   weatherTopic,
